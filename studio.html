@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KarobarAI Studio</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            karobar<span>ai</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="Index.html">Home</a>
+            <a href="Index.html#features">Features</a>
+            <a href="Index.html#pricing">Pricing</a>
+        </div>
+
+        <a href="Index.html" class="nav-btn">
+            Back home
+        </a>
+
+    </nav>
+
+
+    <section class="studio">
+
+        <div class="studio-heading">
+
+            <span>AI STUDIO</span>
+
+            <h2>
+                What are we creating today?
+            </h2>
+
+            <p>
+                Tell KarobarAI about your business
+                and choose what you need.
+            </p>
+
+        </div>
+
+
+        <div class="generator">
+
+            <div class="generator-title">
+
+                <div>
+                    <strong>
+                        Content Generator
+                    </strong>
+
+                    <p>
+                        Powered by KarobarAI
+                    </p>
+                </div>
+
+                <span class="status">
+                    ● Ready
+                </span>
+
+            </div>
+
+
+            <label for="business">
+                Business name
+            </label>
+
+            <input
+                type="text"
+                id="business"
+                placeholder="e.g. XYZ Perfumes"
+            >
+
+
+            <label for="product">
+                Product or service
+            </label>
+
+            <input
+                type="text"
+                id="product"
+                placeholder="e.g. Fragrance Gift Set"
+            >
+
+
+            <label for="type">
+                What do you need?
+            </label>
+
+            <select id="type">
+
+                <option value="caption">
+                    Instagram Caption
+                </option>
+
+                <option value="ad">
+                    Advertisement
+                </option>
+
+                <option value="reply">
+                    Customer Reply
+                </option>
+
+                <option value="ideas">
+                    Content Ideas
+                </option>
+
+            </select>
+
+
+            <button
+                class="generate"
+                onclick="generateContent()"
+            >
+                ✦ Generate Content
+            </button>
+
+
+            <div id="result">
+
+                <div class="empty">
+
+                    <span>✦</span>
+
+                    <p>
+                        Your generated content
+                        will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="Script.js"></script>
+
+</body>
+
+</html>
